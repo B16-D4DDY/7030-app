@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="App de controle financeiro para iPhone pela regra 70/30: essenciais, livre, objetivos e aposentadoria. Sem cadastro, seus dados ficam no seu iPhone.">
+<meta name="description" content="App de controle financeiro para iPhone e Android pela regra 70/30: essenciais, livre, objetivos e aposentadoria. Sem cadastro, seus dados ficam no seu celular.">
 <link rel="canonical" href="https://70-30app.com.br/">
 <meta name="theme-color" content="#0F1E3C">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="70/30 App">
 <meta property="og:title" content="70/30 App — Controle financeiro pela regra 70/30">
-<meta property="og:description" content="App de controle financeiro para iPhone pela regra 70/30: essenciais, livre, objetivos e aposentadoria. Sem cadastro, seus dados ficam no seu iPhone.">
+<meta property="og:description" content="App de controle financeiro para iPhone e Android pela regra 70/30: essenciais, livre, objetivos e aposentadoria. Sem cadastro, seus dados ficam no seu celular.">
 <meta property="og:url" content="https://70-30app.com.br/">
 <meta property="og:image" content="https://70-30app.com.br/imagens/og-7030.jpg">
 <meta property="og:image:width" content="1200">
@@ -18,7 +18,7 @@
 <meta property="og:image:alt" content="70% para hoje, 30% para o futuro — o app 70/30 aberto na tela Resumo">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="70/30 App — Controle financeiro pela regra 70/30">
-<meta name="twitter:description" content="App de controle financeiro para iPhone pela regra 70/30: essenciais, livre, objetivos e aposentadoria. Sem cadastro, seus dados ficam no seu iPhone.">
+<meta name="twitter:description" content="App de controle financeiro para iPhone e Android pela regra 70/30: essenciais, livre, objetivos e aposentadoria. Sem cadastro, seus dados ficam no seu celular.">
 <meta name="twitter:image" content="https://70-30app.com.br/imagens/og-7030.jpg">
 <script type="application/ld+json">
 {
@@ -26,10 +26,10 @@
   "@type": "MobileApplication",
   "name": "70/30 — Controle Financeiro",
   "alternateName": "70/30 App",
-  "description": "App de controle financeiro para iPhone pela regra 70/30: essenciais, livre, objetivos e aposentadoria. Sem cadastro, seus dados ficam no seu iPhone.",
+  "description": "App de controle financeiro para iPhone e Android pela regra 70/30: essenciais, livre, objetivos e aposentadoria. Sem cadastro, seus dados ficam no seu celular.",
   "url": "https://70-30app.com.br/",
   "image": "https://70-30app.com.br/imagens/og-7030.jpg",
-  "operatingSystem": "iOS",
+  "operatingSystem": "iOS, Android",
   "applicationCategory": "FinanceApplication",
   "inLanguage": "pt-BR",
   "installUrl": "https://apps.apple.com/br/app/70-30app-controle-financeiro/id6769233183",
@@ -114,6 +114,16 @@
     text-decoration: none; font-size: 0.95rem; transition: transform 0.2s, box-shadow 0.2s;
   }
   .btn-appstore:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(245,158,11,0.45); }
+  /* Google Play: botão apagado enquanto o app não está publicado */
+  .btn-soon {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: rgba(255,255,255,0.05); border: 1px dashed rgba(255,255,255,0.22);
+    color: rgba(255,255,255,0.55); font-family: 'Syne', sans-serif;
+    font-weight: 700; padding: 14px 26px; border-radius: 100px; font-size: 0.95rem; cursor: default;
+  }
+  .btn-soon small { font-family: 'DM Sans', sans-serif; font-weight: 500; font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--green); }
+  .cta-buttons { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; align-items: center; margin-bottom: 16px; }
+  .cta-buttons .btn-cta-appstore { margin-bottom: 0; }
   .btn-ghost { color: rgba(255,255,255,0.5); font-size: 0.9rem; text-decoration: none; transition: color 0.2s; }
   .btn-ghost:hover { color: white; }
 
@@ -334,7 +344,7 @@
 
 <nav>
   <div class="nav-logo">70<span>/</span>30</div>
-  <a href="https://apps.apple.com/br/app/70-30app-controle-financeiro/id6769233183" target="_blank" class="nav-cta">
+  <a href="#contato" class="nav-cta">
     ⬇︎ Baixar grátis
   </a>
 </nav>
@@ -343,13 +353,14 @@
 <section>
   <div class="hero">
     <div>
-      <div class="hero-eyebrow">✅ Disponível na App Store · iOS</div>
+      <div class="hero-eyebrow">✅ Na App Store · Android em breve</div>
       <h1>70<span>/</span>30<br><span class="rule">A regra que muda<br>sua vida financeira.</span></h1>
       <p class="hero-desc">Uma regra simples. Quatro categorias. Zero complicação.<br>O método 70/30 divide sua renda entre o presente e o futuro – e o app torna esse controle simples no dia a dia.</p>
       <div class="hero-actions">
         <a href="https://apps.apple.com/br/app/70-30app-controle-financeiro/id6769233183" target="_blank" class="btn-appstore">
           🍎 Baixar grátis na App Store
         </a>
+        <span class="btn-soon" aria-label="Google Play, em breve">▶ Google Play <small>em breve</small></span>
         <a href="#como-funciona" class="btn-ghost">Como funciona ↓</a>
       </div>
       <div class="split-bar">
@@ -461,7 +472,7 @@
     <div class="darkmode-text">
       <div class="section-label">Modo escuro</div>
       <h2>Bonito de dia.<br>Perfeito à noite.</h2>
-      <p>Por padrão o app acompanha o modo do seu iPhone. Prefere sempre claro ou sempre escuro? Escolha em Ajustes → Preferências — independente do sistema.</p>
+      <p>Por padrão o app acompanha o modo do seu celular. Prefere sempre claro ou sempre escuro? Escolha em Ajustes → Preferências (no Android, Configurações → Preferências) — independente do sistema.</p>
       <div class="dark-badge">🌙 Claro, escuro ou automático</div>
     </div>
   </div>
@@ -523,10 +534,10 @@
     <div class="feat-card"><div class="feat-icon fi-green">🎯</div><div class="feat-title">Metas com prazo</div><div class="feat-desc">Defina o valor e o prazo. O app calcula o aporte mensal e lança sozinho até você chegar lá. Guardou mais ou menos num mês? Os próximos se ajustam.</div></div>
     <div class="feat-card"><div class="feat-icon fi-cyan">💰</div><div class="feat-title">Aportes dedicados</div><div class="feat-desc">Recebeu um bônus? Direcione para uma categoria específica sem inflar o orçamento base do mês.</div></div>
     <div class="feat-card"><div class="feat-icon fi-orange">🏷️</div><div class="feat-title">Tipos de gasto</div><div class="feat-desc">Mercado, transporte, restaurantes… Marque o tipo e descubra para onde vai o seu dinheiro. Ou crie os seus, com ícone e cor.</div></div>
-    <div class="feat-card"><div class="feat-icon fi-green">✅</div><div class="feat-title">Baixa de pagamento</div><div class="feat-desc">Pagou no débito, em dinheiro ou no Pix? Marque já no lançamento, ou depois com um swipe. Pague a fatura inteira do cartão com um toque.</div></div>
-    <div class="feat-card"><div class="feat-icon fi-purple">📱</div><div class="feat-title">Widget na tela de início</div><div class="feat-desc">Resumo do orçamento direto na tela de início — em 3 tamanhos. Sem precisar abrir o app.</div></div>
+    <div class="feat-card"><div class="feat-icon fi-green">✅</div><div class="feat-title">Baixa de pagamento</div><div class="feat-desc">Pagou no débito, em dinheiro ou no Pix? Marque já no lançamento, ou depois, direto na lista. Pague a fatura inteira do cartão com um toque.</div></div>
+    <div class="feat-card"><div class="feat-icon fi-purple">📱</div><div class="feat-title">Widget na tela de início</div><div class="feat-desc">Resumo do orçamento direto na tela de início do iPhone — em 3 tamanhos. Sem precisar abrir o app. No Android, em breve.</div></div>
     <div class="feat-card"><div class="feat-icon fi-blue">📋</div><div class="feat-title">Organização de gastos</div><div class="feat-desc">Ordene por data da compra, vencimento ou valor. Agrupe por cartão e veja etiquetas como "Vence hoje" e "Atrasada há 3 dias". Errou algo? Toque no gasto e edite.</div></div>
-    <div class="feat-card"><div class="feat-icon fi-purple">🔒</div><div class="feat-title">100% privado</div><div class="feat-desc">Seus dados são seus. Nenhuma conta, nenhum cadastro, nenhum servidor nosso. Apague tudo dentro do próprio app, inclusive o backup no iCloud.</div></div>
+    <div class="feat-card"><div class="feat-icon fi-purple">🔒</div><div class="feat-title">100% privado</div><div class="feat-desc">Seus dados são seus. Nenhuma conta, nenhum cadastro, nenhum servidor nosso. Apague tudo dentro do próprio app — no iPhone, inclusive o backup no iCloud.</div></div>
   </div>
 </section>
 
@@ -548,8 +559,8 @@
           <li>1 cartão em uso por vez, com compras parceladas</li>
           <li>3 meses de histórico</li>
           <li>Aviso quando uma categoria chega a 80%</li>
-          <li>Baixa de pagamento e widget</li>
-          <li>Backup no iCloud e modo escuro</li>
+          <li>Baixa de pagamento e widget (iPhone)</li>
+          <li>Backup automático (iCloud ou Google) e modo escuro</li>
         </ul>
       </div>
       <div class="plan-card premium">
@@ -568,20 +579,23 @@
         </ul>
       </div>
     </div>
-    <p class="plans-note">Premium por pagamento único (vitalício) ou assinatura mensal, pela App Store. Nas primeiras 24h após abrir o app pela primeira vez, o vitalício sai pela metade do preço. Valores nos <a href="/termos">Termos de Uso</a>.</p>
+    <p class="plans-note">Premium por pagamento único (vitalício) ou assinatura mensal, pela App Store ou pelo Google Play. Nas primeiras 24h após abrir o app pela primeira vez, o vitalício sai pela metade do preço. Valores nos <a href="/termos">Termos de Uso</a>.</p>
   </div>
 </section>
 
 <!-- CTA -->
 <section class="cta" id="contato">
   <div class="reveal">
-    <div class="cta-pill">✅ Disponível agora na App Store</div>
+    <div class="cta-pill">✅ Na App Store · Android em breve</div>
     <h2>Pronto para mudar a sua <br>vida financeira?</h2>
     <p class="cta-desc">Baixe grátis e comece em menos de 2 minutos. <br>Sem cadastro, sem conta, sem complicação.</p>
-    <a href="https://apps.apple.com/br/app/70-30app-controle-financeiro/id6769233183" target="_blank" class="btn-cta-appstore">
-      🍎 Baixar grátis na App Store
-    </a><br><br>
-    <div class="cta-note">Disponível para iPhone · iOS 26 ou superior · Grátis com compras opcionais</div>
+    <div class="cta-buttons">
+      <a href="https://apps.apple.com/br/app/70-30app-controle-financeiro/id6769233183" target="_blank" class="btn-cta-appstore">
+        🍎 Baixar grátis na App Store
+      </a>
+      <span class="btn-soon" aria-label="Google Play, em breve">▶ Google Play <small>em breve</small></span>
+    </div>
+    <div class="cta-note">iPhone com iOS 26 ou superior · Android 8 ou superior (em breve) · Grátis com compras opcionais</div>
   </div>
 </section>
 
